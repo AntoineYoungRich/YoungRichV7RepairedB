@@ -1,0 +1,24 @@
+
+body {
+    background-color: #1a001a;
+    color: gold;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+.container {
+    max-width: 500px;
+    margin: auto;
+}
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: gold;
+    color: #1a001a;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ffd700;
+}

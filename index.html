@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Young Rich V7</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Young Rich Engine V7</h1>
+        <button onclick="connectWallet()">Connect Wallet</button>
+        <button onclick="getBalance()">Get Balance</button>
+        <button onclick="getReserve()">Get Reserve</button>
+        <button onclick="withdraw()">Withdraw</button>
+        <button onclick="deposit()">Deposit</button>
+        <p id="status"></p>
+        <p><strong>Balance:</strong> <span id="balance">--</span></p>
+        <p><strong>Reserve:</strong> <span id="reserve">--</span></p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
